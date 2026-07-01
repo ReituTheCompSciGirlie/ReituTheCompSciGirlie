@@ -1,5 +1,5 @@
 # 💫 About Me:
-'m Nobuhle, a Computer Science Honours student specialising in Cybersecurity. I'm passionate about software engineering, particularly where security and AI intersect and I have a growing love for building full-stack applications that are not just functional, but built to withstand the real world. I'm currently deepening my knowledge in cloud technologies and machine learning, and I enjoy writing code that solves problems that actually matter. 
+I'm Nobuhle, a Computer Science Honours student specialising in Cybersecurity. I'm passionate about software engineering, particularly where security and AI intersect and I have a growing love for building full-stack applications that are not just functional, but built to withstand the real world. I'm currently deepening my knowledge in cloud technologies and machine learning, and I enjoy writing code that solves problems that actually matter. 
 
 
 ## 🌐 Socials:
@@ -12,8 +12,6 @@
 ![](https://streak-stats.demolab.com/?user=ReituTheCompSciGirlie&theme=tokyonight&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ReituTheCompSciGirlie&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ReituTheCompSciGirlie&theme=merko&no-frame=false&no-bg=true&margin-w=4)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
